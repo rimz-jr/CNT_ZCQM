@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZCQM01</ARBGB>
+    <MASTERLANG>3</MASTERLANG>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;1 &amp;2 &amp;3 &amp;4</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>선택된 데이터가 없습니다. &amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>&amp; 건의 데이터가 선택되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>데이터가 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>필수값이 누락되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>오류가 존재하는 라인이 포함되어 있습니다. 확인 후 다시 실행하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>중복값이 존재합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>기처리 건이 포함되어 있습니다. 확인 후 다시 실행하세요.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>마스터검사특성 &amp;1 &amp;2 이 존재하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>선택한 파일이 없습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>업로드 오류</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>검사계획이 존재하지 않습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>검사로트 &amp;1 &amp;2 가 생성되었습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>검사로트 생성 중 오류 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>배치 생성중 오류가 발생하였습니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>공장달력의 공휴일이므로 검사 생성을 중단합니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>합부판정이 되지 않은 로트입니다.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>3</SPRSL>
+     <ARBGB>ZCQM01</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>경로가 지정되지 않았습니다.</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>
